@@ -7,7 +7,7 @@ The Cancer Genome Atlas (TCGA) Liver Hepatocellular Carcinoma (LIHC) cohort.
 
 - **Dataset:** TCGA LIHC RNA-seq counts via `recount3` (421 samples: 371 primary tumors, 50 adjacent normal)
 - **Pipeline:** `recount3` → `DESeq2` → `ggplot2` / `pheatmap` / `EnhancedVolcano`
-- **Goal:** Identify genes differentially expressed between HCC tumors and matched normal liver tissue.
+- **Goal:** Identify genes differentially expressed between HCC tumors and adjacent normal liver tissue.
 
 ## Key Results
 
